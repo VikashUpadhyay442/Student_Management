@@ -1,0 +1,46 @@
+{
+    "23": {
+        "name": "Vikrant Upadhyay",
+        "age": 20,
+        "grades": [
+            97,
+            92,
+            87,
+            82,
+            100
+        ]
+    },
+    "24": {
+        "name": "Vikash Upadhyay",
+        "age": 22,
+        "grades": [
+            97,
+            98,
+            92,
+            94,
+            100
+        ]
+    },
+    "1": {
+        "name": "Shiv Kumar",
+        "age": 20,
+        "grades": [
+            92,
+            34,
+            34,
+            55,
+            54
+        ]
+    },
+    "72": {
+        "name": "Ram Singh",
+        "age": 22,
+        "grades": [
+            56,
+            57,
+            58,
+            55,
+            50
+        ]
+    }
+}
